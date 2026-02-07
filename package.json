@@ -1,0 +1,20 @@
+{
+  "name": "fabricgroup",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test tests/parabank.e2e.spec.ts",
+    "test:ui": "npx playwright test tests/parabank.e2e.spec.ts --ui",
+    "test:headed": "npx playwright test tests/parabank.e2e.spec.ts --headed",
+    "test:headless": "npx playwright test tests/parabank.e2e.spec.ts --headless",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.1"
+  }
+}

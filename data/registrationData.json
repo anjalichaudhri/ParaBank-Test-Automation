@@ -1,0 +1,15 @@
+{
+    "firstName": "TestUser_John",
+    "lastName": "TestUser_Doe",
+    "address": {
+        "street": "123 Main St",
+        "city": "Anytown",
+        "state": "CA",
+        "zipCode": "12345"
+    },
+    "phoneNumber": "123-456-7890",
+    "ssn": "123-45-6789",
+    "username": "TestUser_john",
+    "password": "password123",
+    "confirmPassword": "password123"
+}
