@@ -132,6 +132,12 @@ npx playwright show-report
 5. **Maintainable Code**: Clear naming, documentation, and organization
 6. **Error Handling**: Proper error handling and logging throughout
 
+## CI/CD Integration
+
+### Jenkins Integration
+
+This framework includes Jenkins CI/CD integration via `Jenkinsfile` for automated test execution.
+
 ## Dependencies
 
 - `@playwright/test` - Playwright testing framework

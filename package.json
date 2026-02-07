@@ -1,6 +1,7 @@
 {
-  "name": "fabricgroup",
+  "name": "parabank-test-automation",
   "version": "1.0.0",
+  "description": "Test automation framework for ParaBank application using Playwright, TypeScript, and Page Object Model",
   "main": "index.js",
   "scripts": {
     "test": "npx playwright test tests/parabank.e2e.spec.ts",
@@ -9,12 +10,18 @@
     "test:headless": "npx playwright test tests/parabank.e2e.spec.ts --headless",
     "report": "npx playwright show-report"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "playwright",
+    "test-automation",
+    "e2e-testing",
+    "typescript",
+    "page-object-model"
+  ],
+  "author": "anjalichaudhri",
   "license": "ISC",
-  "description": "",
   "devDependencies": {
     "@playwright/test": "^1.58.2",
-    "@types/node": "^25.2.1"
+    "@types/node": "^25.2.1",
+    "typescript": "^5.0.0"
   }
 }
