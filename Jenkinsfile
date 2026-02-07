@@ -10,6 +10,12 @@ pipeline {
         CI = 'true'
     }
     
+    // Pipeline can be triggered manually, via SCM polling, or webhooks
+    // Configure triggers in Jenkins job configuration or uncomment below:
+    // triggers {
+    //     pollSCM('H/15 * * * *') // Poll SCM every 15 minutes
+    // }
+    
     stages {
         stage('Checkout') {
             steps {
